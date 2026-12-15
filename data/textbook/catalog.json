@@ -3,16 +3,16 @@
   "publicationMode": "web-only",
   "pdfVersion": 4,
   "title": "科学智能原理与实践",
-  "sourceHash": "83365200b2dbaf478968a4a20d5f5f9d0221a00133fa4d8057fa543b51ba5688",
-  "buildHash": "86b84d91fcc71342d01891293de761e41d7c7a933aa3ae3d2ab3cf4833018e28",
+  "sourceHash": "ccbe36162ed91d060c40042056975c263ffd1ae5c1ccd78e70d0cf5a6382958e",
+  "buildHash": "b2d6f9b21d92af30c090782a7f83448bfb65d99c300f44d7e035d9a0f50782c0",
   "statistics": {
     "chapters": 6,
     "figures": 101,
     "tables": 39
   },
   "sourceRepository": "https://github.com/BUPT-AI4S/AI4SBook",
-  "sourceCommit": "85dec4ce9b2596ca1be488ec6228f3182814197d",
-  "pages": 315,
+  "sourceCommit": "d7223f4880c5805e3285116b75faaa16308dc497",
+  "pages": 310,
   "bookPdfUrl": null,
   "bookPdfSha256": null,
   "chapters": [
@@ -30,7 +30,7 @@
       "pdfUrl": null,
       "pdfSha256": null,
       "contentUrl": "data/textbook/chapters/ch06-scientific-data.json",
-      "contentSha256": "fb59914c2467b6898df23afb3763fab0e945c82af1cbd70884d183b0fcd074ba"
+      "contentSha256": "f747c0f351fe66035f8cb0c1fb0de5e01e555c2b882ff0c6f10e9b6c2a930cf2"
     },
     {
       "id": "ch13-knowledge-rag",
@@ -46,7 +46,7 @@
       "pdfUrl": null,
       "pdfSha256": null,
       "contentUrl": "data/textbook/chapters/ch13-knowledge-rag.json",
-      "contentSha256": "902b40cca0ae25f22258c5945ab2d80ee45a5467e36b5c991b49e633cc959a44"
+      "contentSha256": "631995944da787fdc34b6931c9c58f2909eb71ca3b12de07aae71d2ab85ba601"
     },
     {
       "id": "ch04-pretraining",
@@ -62,7 +62,7 @@
       "pdfUrl": null,
       "pdfSha256": null,
       "contentUrl": "data/textbook/chapters/ch04-pretraining.json",
-      "contentSha256": "492c826050f39a06c33f6b643fcff3e19a1640b7fdc6e1b5f11fe37f32218a8d"
+      "contentSha256": "153ccc5f10f19dfec4e1ace0ee1c7d8a01704279e8fc8c7601d11f7dff64379c"
     },
     {
       "id": "ch05-scientific-agents",
@@ -78,7 +78,7 @@
       "pdfUrl": null,
       "pdfSha256": null,
       "contentUrl": "data/textbook/chapters/ch05-scientific-agents.json",
-      "contentSha256": "bbb3331a7b6b4aa9f956e64765e57453ba3baddeef09fba3f622bffde165032c"
+      "contentSha256": "90152a88c978ac3af6f4734c35725aeb784ebfbd17989333e229cabffd8d8ea2"
     },
     {
       "id": "ch03-evaluation",
@@ -90,11 +90,11 @@
       "status": "available",
       "hasCitations": true,
       "summary": "区分科学任务、研究工作流与科学发现的测评目标，能够设计测试数据、选择评价依据，并审查测评结论的适用条件。",
-      "pages": 59,
+      "pages": 54,
       "pdfUrl": null,
       "pdfSha256": null,
       "contentUrl": "data/textbook/chapters/ch03-evaluation.json",
-      "contentSha256": "f1d13b7f6dfd6526489b26f0ab795c6d1e7c79b68f1d44d87af8155129f9e043"
+      "contentSha256": "4f77e5fd8ee6762aaa6476496eab83ed6a96f47a7d9ee533b6fd8ec5dc58caf2"
     },
     {
       "id": "ch16-autonomous-laboratory",
@@ -110,7 +110,7 @@
       "pdfUrl": null,
       "pdfSha256": null,
       "contentUrl": "data/textbook/chapters/ch16-autonomous-laboratory.json",
-      "contentSha256": "33bf516359a34f142d8c851131fab619941c59b7c661c6bd2e3f787a76c5336d"
+      "contentSha256": "ca109cce76e68c24c11171820ceed4f46acf8737f0b5a8db5f4c1394e6df31e1"
     }
   ]
 }

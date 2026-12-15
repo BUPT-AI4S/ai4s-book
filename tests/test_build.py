@@ -401,7 +401,9 @@ class BookBuildTests(unittest.TestCase):
     def test_all_original_preview_pages_are_present(self):
         catalog = json.loads((ROOT / 'data/textbook/catalog.json').read_text(encoding='utf-8'))
         index = book.validate_previews(ROOT, catalog)
-        self.assertEqual([index['chapters'][c['id']]['pageCount'] for c in catalog['chapters']], [66, 88, 107, 107, 59, 53])
+        counts = [index['chapters'][c['id']]['pageCount'] for c in catalog['chapters']]
+        self.assertEqual(counts, [66, 88, 107, 107, 54, 53])
+        self.assertEqual(counts, [c['pages'] for c in catalog['chapters']])
 
     def test_original_preview_preserves_citation_link_destinations(self):
         index = json.loads((ROOT / 'data/textbook/previews/index.json').read_text(encoding='utf-8'))

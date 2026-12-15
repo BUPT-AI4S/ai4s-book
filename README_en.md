@@ -55,7 +55,7 @@ The book is in **Chinese**, with bilingual project information and website navig
 
 ## Latest content update
 
-November 17, 2026: synchronized the revised scientific data, knowledge modeling, foundation models, scientific agents and evaluation chapters. All six web chapters and 480 original-layout preview pages use the same source version, with 101 figures and 39 tables. Existing reading links and clickable citations are preserved.
+On December 15, 2026, we updated [Sections 5.2 and 5.3](https://bupt-ai4s.github.io/ai4s-book/read.html?chapter=ch03-evaluation#sec:ch05-source-2). Three OC20 tasks illustrate how to define model inputs and outputs. The revised sections also explain how to build test samples, split data and verify reference answers. We updated the references and regenerated all 475 preview pages across the six chapters.
 
 ## Feedback and contributions
 
